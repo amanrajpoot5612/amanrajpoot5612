@@ -49,7 +49,7 @@ JWT • Multer • REST APIs • CI/CD • .env Configs
 ---
 
 #### 🧩 My Developer Portfolio  
-🌐 [Live Site](https://www.amanrajput.online/) | 📁 [Repo](https://github.com/amanrajpoot5612/portfolio-aman)
+🌐 [Live Site](https://www.amanrajput.in/) | 📁 [Repo](https://github.com/amanrajpoot5612/portfolio-aman)
 
 > My modern, responsive portfolio showcasing projects, skills, and contact links. Smooth animations via Framer Motion and designed to reflect my product-first approach.
 
